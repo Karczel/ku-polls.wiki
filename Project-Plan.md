@@ -56,7 +56,6 @@ Each iteration starts on Monday and ends on Saturday. Sunday will be used for re
 
 ## Timeline
 
--sample-
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
@@ -96,4 +95,3 @@ Each iteration starts on Monday and ends on Saturday. Sunday will be used for re
 |     4     | Application runs on platforms meeting the software requrements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
 
--mine-

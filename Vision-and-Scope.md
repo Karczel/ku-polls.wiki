@@ -32,4 +32,4 @@
 -will never be added
 
 ## References
-[sample-vision](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md)
+1. [sample-vision](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md)

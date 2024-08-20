@@ -56,6 +56,8 @@ Each iteration starts on Monday and ends on Saturday. Sunday will be used for re
 
 ## Timeline
 
+-sample-
+
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application using Django. |
@@ -93,3 +95,5 @@ Each iteration starts on Monday and ends on Saturday. Sunday will be used for re
 |           | Users are required to authenticate in order to vote. |
 |     4     | Application runs on platforms meeting the software requrements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
+
+-mine-

@@ -1,1 +1,3 @@
-![Domain Model drawio](https://github.com/user-attachments/assets/1ce49f4f-cfaa-4c26-b589-dbe2f7c72e0c)
+![Domain Model](https://github.com/user-attachments/assets/d7813ea1-f7e7-4aae-98a1-eb233fb6c566)
+or
+![Domain Model copy](https://github.com/user-attachments/assets/556033d9-410c-473b-a832-c803cf9fac42)

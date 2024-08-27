@@ -4,3 +4,12 @@
    - **Acceptance Criteria** - how to evaluate the result?
 
 ---to be updated ---
+
+# Goal
+
+
+# Milestone
+
+# Features
+
+# Acceptance Criteria

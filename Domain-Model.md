@@ -8,7 +8,8 @@ or
 
 ![Domain Model copy](https://github.com/user-attachments/assets/556033d9-410c-473b-a832-c803cf9fac42)
 
-### Here, Many Choices can have the same Question, <br>
+### Here, 
+Many Choices can have the same Question, <br>
 Where the relationship is that many Choices are a response to 1 Question
 
 We show both of them here because Django automatically creates the reverse reference for us

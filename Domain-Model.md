@@ -44,9 +44,9 @@ class Votes(choice: Choice) -> int:
     @property
     def votes(self):
         return votes
+
     @property
     def question(self):
         """Return question of the choice of the vote"""
         return self.choice.question
-    ...
 ```

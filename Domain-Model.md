@@ -16,15 +16,37 @@ Where the relationship is that many Choices are a response to 1 Question
 
 We show both of them here because Django automatically creates the reverse reference for us
 
-
 # Iteration 3 Domain Model
-![Domain Model drawio](https://github.com/user-attachments/assets/e630f5a7-9bad-4374-9288-aa73e25a1218)
+![Domain Model drawio](https://github.com/user-attachments/assets/c54e1d17-cb3d-4056-8629-8c0b13156856)
 
 User model holds many Question info, and in each question info, record what the user had chosen for that question
+
 example Python code:
 ```
 def votes(choice: Choice) -> int:
-        """Return the total number of votes for a choice."""
-        """get all user's choices-> count occurrence in the same question id"""
-        filter(Question.id=chosen, Choice.id=<given choice>)
+    """Return the total number of votes for a choice."""
+    return choice.votes.votes
+```
+
+where:
+```
+class Choices
+    def __init__(self, question: Question, votes: Votes):
+        self.question = question
+        self.votes = votes
+```
+```
+class Votes(choice: Choice) -> int:
+    def __init__(self, votes=0, choice: Choice):
+        self.votes = votes
+        self.choice = choice
+
+    @property
+    def votes(self):
+        return votes
+    @property
+    def question(self):
+        """Return question of the choice of the vote"""
+        return self.choice.question
+    ...
 ```

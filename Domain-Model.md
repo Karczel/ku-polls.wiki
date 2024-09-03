@@ -25,28 +25,14 @@ example Python code:
 ```
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
-    return choice.votes.votes
+    return choice.vote_set.count()
 ```
 
 where:
 ```
 class Choices
-    def __init__(self, question: Question, votes: Votes):
+    def __init__(self, question: Question, votes_set):
         self.question = question
-        self.votes = votes
+        self.votes_set = votes_set
 ```
-```
-class Votes(choice: Choice) -> int:
-    def __init__(self, votes=0, choice: Choice):
-        self.votes = votes
-        self.choice = choice
-
-    @property
-    def votes(self):
-        return votes
-
-    @property
-    def question(self):
-        """Return question of the choice of the vote"""
-        return self.choice.question
-```
+and votes_set = [user_a, user_b, ...]

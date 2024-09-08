@@ -1,21 +1,3 @@
-![Domain Model](https://github.com/user-attachments/assets/d7813ea1-f7e7-4aae-98a1-eb233fb6c566)
-
-### Question to Choices
-Here, 
-One Question object can have many Choices, <br>
-Where the relationship is that Question has Choices
-
-or
-
-![Domain Model copy](https://github.com/user-attachments/assets/556033d9-410c-473b-a832-c803cf9fac42)
-
-### Choices to Question
-Here, 
-Many Choices can have the same Question, <br>
-Where the relationship is that many Choices are a response to 1 Question
-
-We show both of them here because Django automatically creates the reverse reference for us
-
 # Iteration 3 Domain Model
 ![Domain Model drawio](https://github.com/user-attachments/assets/c54e1d17-cb3d-4056-8629-8c0b13156856)
 
@@ -36,3 +18,22 @@ class Choices
         self.votes_set = votes_set
 ```
 and votes_set = [user_a, user_b, ...]
+
+# Iteration 1 Domain Model
+![Domain Model](https://github.com/user-attachments/assets/d7813ea1-f7e7-4aae-98a1-eb233fb6c566)
+
+### Question to Choices
+Here, 
+One Question object can have many Choices, <br>
+Where the relationship is that Question has Choices
+
+or
+
+![Domain Model copy](https://github.com/user-attachments/assets/556033d9-410c-473b-a832-c803cf9fac42)
+
+### Choices to Question
+Here, 
+Many Choices can have the same Question, <br>
+Where the relationship is that many Choices are a response to 1 Question
+
+We show both of them here because Django automatically creates the reverse reference for us

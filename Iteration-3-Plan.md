@@ -31,3 +31,7 @@ Create User Authorization and vote limit per account
 > * Confirmation message after a vote was submitted
 > * Non-voters can still see vote results
 * Event Logging
+> * Log in
+> * Log out
+> * Failed Log in
+> * Vote submissions

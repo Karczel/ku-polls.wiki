@@ -20,3 +20,5 @@ No user authorization data nor their activities on this project should be leaked
 User-friendly interface that's easy to use and understand.
 * **Scalability** <br>
 The system doesn't crash or slow down when the web traffic increases.
+* **Accountability** <br>
+Auditing user actions for compliance and post-incident analysis.

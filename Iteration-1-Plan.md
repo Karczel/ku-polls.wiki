@@ -21,7 +21,7 @@ Test run by cloning the repository, set up and
 
 ```python3 loaddata data/polls-v1.json```
 
-```python3 manage.py runserver``
+```python3 manage.py runserver```
 and go to `http://localhost:8000` and add `/polls/` to start navigating and vote<br>
 
 # Domain Models <br>

@@ -1,8 +1,8 @@
 # Goal
 1. Add new features, such as:
-* Closing polls
-* View results without voting
-* Redirect error pages to index
+* Closing polls.
+* View results without voting.
+* Redirect error pages to index.
 2. Security
 3. Follow flake8 format
 # Milestone

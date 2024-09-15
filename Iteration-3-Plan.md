@@ -16,7 +16,7 @@ Create User Authorization and vote limit per account.
 * When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for xxxx has been recorded”.
 * A visitor can login and logout.
 * A link for “Login” or “Logout” is shown on all web pages.
-* Anyone can view the list of polls and poll results (same as before).
+* Anyone can view the list of polls and poll results.
 * Log important events: login, logout, failed login, and submitting a vote.
 
 # Acceptance Criteria

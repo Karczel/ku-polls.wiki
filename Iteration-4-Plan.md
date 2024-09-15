@@ -7,7 +7,7 @@ Automate unit tests with GitHub, review and revise the program functionality bef
 * Installation tutorial is completed and tested.
 * Running the application tutorial is completed and tested.
 # Features
-* Automation unit testing using Github.
+* Automate unit testing using Github.
 # Acceptance Criteria
 * User know how to install and run the application from given documents.
 * Users can navigate freely at any page that does not require User Authentication.

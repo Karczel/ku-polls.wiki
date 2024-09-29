@@ -1,5 +1,6 @@
 # Goal
 Create User Authorization and vote limit per account.
+A visitor must authenticate to vote and the app remembers every user's previous choice on a poll.
 
 # Milestone
 * A visitor can login in and log out.
